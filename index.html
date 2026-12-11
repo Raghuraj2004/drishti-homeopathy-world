@@ -31,13 +31,15 @@
 
     <a class="brand" href="#home" aria-label="Drishti Homeopathic World home">
       <img src="drishti-logo.jpg" alt="Drishti clinic emblem">
+
       <span>
         <strong>Drishti Homeopathic World</strong>
         <small>Heal <i>•</i> Balance <i>•</i> Thrive</small>
       </span>
     </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation" aria-expanded="false">
       ☰
     </button>
 
@@ -58,7 +60,9 @@
 
       <div class="hero-copy">
 
-        <span class="eyebrow">HOLISTIC CARE • TEAM-BASED INITIATIVE</span>
+        <span class="eyebrow">
+          HOLISTIC CARE • TEAM-BASED INITIATIVE
+        </span>
 
         <h1>
           Your wellbeing matters.<br>
@@ -73,16 +77,14 @@
         <div class="hero-actions">
 
           <a class="button button-primary"
-             href="https://wa.me/919555715210"
-             target="_blank"
-             rel="noopener">
+            href="https://wa.me/919555715210"
+            target="_blank" rel="noopener">
             Continue on WhatsApp ↗
           </a>
 
           <a class="button button-light"
-             href="https://www.instagram.com/drishtihomeopathicworld?dmpr=MXJvd2o5a3JhZjltZQ=="
-             target="_blank"
-             rel="noopener">
+            href="https://www.instagram.com/drishtihomeopathicworld?dmpr=MXJvd2o5a3JhZjltZQ=="
+            target="_blank" rel="noopener">
             Continue on Instagram ↗
           </a>
 
@@ -102,10 +104,12 @@
 
         <div class="hero-card">
           <div class="hero-card-mark">✧</div>
+
           <p>
             Holistic care.<br>
             <strong>Healthier you.</strong>
           </p>
+
           <small>Listen • Understand • Guide</small>
         </div>
 
@@ -122,6 +126,7 @@
 
       <div>
         <span class="fee-amount">₹0</span>
+
         <span>
           <strong>Online consultation fee</strong>
           <small>As currently offered by the clinic</small>
@@ -138,12 +143,14 @@
     <section class="section about-section" id="about">
 
       <div class="section-heading">
+
         <span class="eyebrow">ABOUT DRISHTI</span>
 
         <h2>
           A positive step towards<br>
           <em>complete wellness.</em>
         </h2>
+
       </div>
 
       <div class="about-copy">
@@ -172,6 +179,7 @@
     <section class="section concerns-section" id="concerns">
 
       <div class="section-heading centered">
+
         <span class="eyebrow">AREAS OF SUPPORT</span>
 
         <h2>
@@ -182,6 +190,7 @@
           Reach out to discuss your concerns and understand
           suitable next steps.
         </p>
+
       </div>
 
       <div class="concern-grid">
@@ -253,11 +262,13 @@
       <div class="section section-inner">
 
         <div class="section-heading centered">
+
           <span class="eyebrow">WHAT WE OFFER</span>
 
           <h2>
             Care that starts <em>with you.</em>
           </h2>
+
         </div>
 
         <div class="service-grid">
@@ -319,6 +330,7 @@
 
         <div class="contact-detail">
           <span>☎</span>
+
           <div>
             <small>Call / WhatsApp</small>
             <strong>9555715210</strong>
@@ -327,8 +339,10 @@
 
         <div class="contact-detail">
           <span>✉</span>
+
           <div>
             <small>Email</small>
+
             <strong>
               <a href="mailto:dristhihomeopathicworld@gmail.com">
                 dristhihomeopathicworld@gmail.com
@@ -339,17 +353,30 @@
 
       </div>
 
+      <!-- Appointment Form -->
       <form class="appointment-form" id="appointmentForm">
 
         <h3>Appointment request</h3>
 
         <label for="patientName">Your name</label>
-        <input id="patientName" name="name" required maxlength="70"
+
+        <input
+          id="patientName"
+          name="name"
+          type="text"
+          required
+          maxlength="70"
           placeholder="Enter your name">
 
         <label for="patientPhone">Phone number</label>
-        <input id="patientPhone" name="phone" required
-          inputmode="tel" maxlength="15"
+
+        <input
+          id="patientPhone"
+          name="phone"
+          type="tel"
+          required
+          inputmode="tel"
+          maxlength="15"
           placeholder="Enter your contact number">
 
         <label for="patientConcern">
@@ -370,25 +397,58 @@
           Preferred time to contact you (optional)
         </label>
 
-        <input id="preferredTime" name="time" maxlength="60"
+        <input
+          id="preferredTime"
+          name="time"
+          type="text"
+          maxlength="60"
           placeholder="e.g. 5 PM – 7 PM">
 
         <label for="patientMessage">
           Message (optional)
         </label>
 
-        <textarea id="patientMessage" name="message" rows="3"
+        <textarea
+          id="patientMessage"
+          name="message"
+          rows="3"
           maxlength="500"
           placeholder="Briefly describe your request. Avoid sharing highly sensitive medical details here."></textarea>
 
-        <button class="button button-primary submit-button"
-          type="submit">
-          Continue on WhatsApp →
-        </button>
+        <!-- Social Media Buttons -->
+        <div class="appointment-social-buttons">
+
+          <!-- WhatsApp Form Submit -->
+          <button
+            class="button button-primary submit-button"
+            type="submit">
+            Continue on WhatsApp →
+          </button>
+
+          <!-- Instagram -->
+          <a
+            class="button button-light"
+            href="https://www.instagram.com/drishtihomeopathicworld?dmpr=MXJvd2o5a3JhZjltZQ=="
+            target="_blank"
+            rel="noopener">
+            Continue on Instagram ↗
+          </a>
+
+          <!-- Facebook -->
+          <a
+            class="button button-light"
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener">
+            Continue on Facebook ↗
+          </a>
+
+        </div>
 
         <small class="form-privacy">
-          This form does not store your information. It prepares
-          a WhatsApp message for you to review and send.
+          This form does not store your information. The WhatsApp
+          button prepares a message for you to review and send.
+          Instagram and Facebook buttons open their respective pages.
         </small>
 
         <p class="form-status" id="formStatus" role="status"></p>
@@ -397,10 +457,11 @@
 
     </section>
 
-    <!-- Location -->
+    <!-- Location Section -->
     <section class="location-section">
 
       <div>
+
         <span class="eyebrow">OUR FUTURE OFFLINE BRANCH</span>
 
         <h2>
@@ -410,11 +471,14 @@
         <p>
           District Maharajganj, Uttar Pradesh – 273302
         </p>
+
       </div>
 
-      <a class="button button-light"
+      <a
+        class="button button-light"
         href="https://maps.app.goo.gl/h2Kd1QAsyzG4sY4QA"
-        target="_blank" rel="noopener">
+        target="_blank"
+        rel="noopener">
         View exact clinic location on map ↗
       </a>
 
@@ -427,7 +491,8 @@
 
     <div class="footer-brand">
 
-      <img src="drishti-logo.jpg" alt="Drishti Homeopathic World Logo">
+      <img src="drishti-logo.jpg"
+        alt="Drishti Homeopathic World Logo">
 
       <div>
         <strong>Drishti Homeopathic World</strong>
@@ -443,24 +508,31 @@
       A team-based healthcare initiative
     </p>
 
+    <!-- Footer Social Links -->
     <div class="footer-links">
 
       <a href="mailto:dristhihomeopathicworld@gmail.com">
         Email
       </a>
 
-      <a href="https://wa.me/919555715210"
-        target="_blank" rel="noopener">
+      <a
+        href="https://wa.me/919555715210"
+        target="_blank"
+        rel="noopener">
         WhatsApp
       </a>
 
-      <a href="https://www.instagram.com/drishtihomeopathicworld?dmpr=MXJvd2o5a3JhZjltZQ=="
-        target="_blank" rel="noopener">
+      <a
+        href="https://www.instagram.com/drishtihomeopathicworld?dmpr=MXJvd2o5a3JhZjltZQ=="
+        target="_blank"
+        rel="noopener">
         Instagram
       </a>
 
-      <a href="https://www.facebook.com/"
-        target="_blank" rel="noopener">
+      <a
+        href="https://www.facebook.com/"
+        target="_blank"
+        rel="noopener">
         Facebook
       </a>
 
@@ -482,9 +554,11 @@
   </footer>
 
   <!-- Floating WhatsApp Button -->
-  <a class="whatsapp-float"
+  <a
+    class="whatsapp-float"
     href="https://wa.me/919555715210"
-    target="_blank" rel="noopener"
+    target="_blank"
+    rel="noopener"
     aria-label="Chat with Drishti on WhatsApp">
     ☏
   </a>
