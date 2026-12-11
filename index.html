@@ -2,27 +2,27 @@
 <!DOCTYPE html>
 <html lang="en">
 
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b4936">
 
-  <!-- SEO -->
+  <!-- Primary SEO -->
   <title>Drishti Homeopathic World | Online Homeopathic Consultation</title>
 
   <meta name="description"
-    content="Drishti Homeopathic World offers online homeopathic consultation and wellness guidance by Dr. Krishna Kumar Singh, BHMS(S). Contact us for online consultation across India.">
+    content="Drishti Homeopathic World provides online homeopathic consultation and wellness guidance by Dr. Krishna Kumar Singh, BHMS(S). Contact us for online consultation across India.">
 
   <meta name="robots" content="index, follow">
 
   <link rel="canonical"
     href="https://drishti-homeopathy-world.pages.dev/">
 
-  <!-- Open Graph -->
+  <!-- Open Graph SEO -->
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Drishti Homeopathic World">
   <meta property="og:title"
-    content="Drishti Homeopathic World | Online Consultation">
+    content="Drishti Homeopathic World | Online Homeopathic Consultation">
   <meta property="og:description"
     content="Online homeopathic consultation and wellness guidance by Dr. Krishna Kumar Singh, BHMS(S).">
   <meta property="og:url"
@@ -30,12 +30,14 @@
   <meta property="og:image"
     content="https://drishti-homeopathy-world.pages.dev/drishti-logo.jpg">
 
-  <!-- Twitter -->
+  <!-- Twitter SEO -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title"
-    content="Drishti Homeopathic World">
+    content="Drishti Homeopathic World | Online Consultation">
   <meta name="twitter:description"
-    content="Online homeopathic consultation and wellness guidance.">
+    content="Online homeopathic consultation and wellness guidance across India.">
+  <meta name="twitter:image"
+    content="https://drishti-homeopathy-world.pages.dev/drishti-logo.jpg">
 
   <!-- Favicon -->
   <link rel="icon" type="image/jpeg" href="drishti-logo.jpg">
@@ -44,40 +46,63 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
     rel="stylesheet">
 
   <!-- CSS -->
   <link rel="stylesheet" href="style.css">
 
-  <!-- Structured Data -->
+  <!-- Structured Data: Organization and Website -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Drishti Homeopathic World",
-    "url": "https://drishti-homeopathy-world.pages.dev/",
-    "logo": "https://drishti-homeopathy-world.pages.dev/drishti-logo.jpg",
-    "description": "Online homeopathic consultation and wellness guidance.",
-    "telephone": "+919555715210",
-    "email": "dristhihomeopathicworld@gmail.com",
-    "areaServed": {
-      "@type": "Country",
-      "name": "India"
-    },
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+919555715210",
-      "contactType": "customer support",
-      "availableLanguage": ["English", "Hindi"]
-    },
-    "sameAs": [
-      "https://www.instagram.com/drishtihomeopathicworld/"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://drishti-homeopathy-world.pages.dev/#organization",
+        "name": "Drishti Homeopathic World",
+        "url": "https://drishti-homeopathy-world.pages.dev/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://drishti-homeopathy-world.pages.dev/drishti-logo.jpg"
+        },
+        "description": "Drishti Homeopathic World provides online homeopathic consultation and wellness guidance.",
+        "telephone": "+919555715210",
+        "email": "dristhihomeopathicworld@gmail.com",
+        "areaServed": {
+          "@type": "Country",
+          "name": "India"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+919555715210",
+          "email": "dristhihomeopathicworld@gmail.com",
+          "contactType": "customer support",
+          "availableLanguage": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "sameAs": [
+          "https://www.instagram.com/drishtihomeopathicworld/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://drishti-homeopathy-world.pages.dev/#website",
+        "url": "https://drishti-homeopathy-world.pages.dev/",
+        "name": "Drishti Homeopathic World",
+        "publisher": {
+          "@id": "https://drishti-homeopathy-world.pages.dev/#organization"
+        },
+        "inLanguage": "en-IN"
+      }
     ]
   }
   </script>
-</head>
 
+</head>
 
 <body>
 
@@ -88,13 +113,17 @@
   <!-- Header -->
   <header class="site-header">
 
-    <a class="brand" href="#home" aria-label="Drishti Homeopathic World home">
-      <img src="drishti-logo.jpg" alt="Drishti clinic emblem">
+    <a class="brand" href="#home"
+      aria-label="Drishti Homeopathic World home">
+
+      <img src="drishti-logo.jpg"
+        alt="Drishti Homeopathic World logo">
 
       <span>
         <strong>Drishti Homeopathic World</strong>
         <small>Heal <i>•</i> Balance <i>•</i> Thrive</small>
       </span>
+
     </a>
 
     <button class="menu-toggle" id="menuToggle"
@@ -120,17 +149,18 @@
       <div class="hero-copy">
 
         <span class="eyebrow">
-          HOLISTIC CARE • TEAM-BASED INITIATIVE
+          ONLINE CONSULTATION • WELLNESS GUIDANCE
         </span>
 
         <h1>
-          Your wellbeing matters.<br>
-          <em>Every step of the way.</em>
+          Online Homeopathic Consultation.<br>
+          <em>Care that starts with you.</em>
         </h1>
 
         <p>
-          We are here to listen, understand and guide you with a
-          thoughtful, patient-centred approach.
+          Welcome to Drishti Homeopathic World. We are here to
+          listen, understand and guide you through online
+          consultation with a thoughtful, patient-centred approach.
         </p>
 
         <div class="hero-actions">
@@ -150,7 +180,7 @@
         </div>
 
         <div class="trust-note">
-          <span>✦</span> Online consultation currently available
+          <span>✦</span> Online consultation available across India
         </div>
 
       </div>
@@ -162,6 +192,7 @@
         <div class="hero-leaf leaf-two">❧</div>
 
         <div class="hero-card">
+
           <div class="hero-card-mark">✧</div>
 
           <p>
@@ -170,6 +201,7 @@
           </p>
 
           <small>Listen • Understand • Guide</small>
+
         </div>
 
         <div class="floating-pill">
@@ -184,12 +216,14 @@
     <section class="fee-banner">
 
       <div>
+
         <span class="fee-amount">₹0</span>
 
         <span>
           <strong>Online consultation fee</strong>
           <small>As currently offered by the clinic</small>
         </span>
+
       </div>
 
       <p>
@@ -215,7 +249,7 @@
       <div class="about-copy">
 
         <p>
-          Drishti Homeopathic World is a team-based healthcare
+          Drishti Homeopathic World is an online healthcare
           initiative led by
           <strong>Dr. Krishna Kumar Singh, BHMS(S), Kanpur.</strong>
         </p>
@@ -223,7 +257,8 @@
         <p>
           Our approach begins with listening. We aim to understand
           each person's concerns and provide guidance in a
-          respectful and supportive environment.
+          respectful and supportive environment through online
+          consultation.
         </p>
 
         <a class="text-link" href="#appointment">
@@ -255,53 +290,78 @@
       <div class="concern-grid">
 
         <article class="concern-card featured">
+
           <div class="card-icon">☘</div>
+
           <h3>Mental & emotional wellbeing</h3>
+
           <p>
             Anxiety, stress, low mood, sleep difficulties,
             overthinking and emotional concerns.
           </p>
+
           <span class="card-number">01</span>
+
         </article>
 
         <article class="concern-card">
+
           <div class="card-icon">❀</div>
+
           <h3>Skin & hair</h3>
+
           <p>
             Skin concerns, acne, allergies, itching, hair fall
             and related concerns.
           </p>
+
           <span class="card-number">02</span>
+
         </article>
 
         <article class="concern-card">
+
           <div class="card-icon">〰</div>
+
           <h3>Respiratory & digestive health</h3>
+
           <p>
             Cough, cold, breathing concerns, acidity, gas,
             constipation and digestive concerns.
           </p>
+
           <span class="card-number">03</span>
+
         </article>
 
         <article class="concern-card">
+
           <div class="card-icon">✧</div>
+
           <h3>Other health concerns</h3>
+
           <p>
             Joint discomfort, kidney stones, women's health
             and menstrual concerns.
           </p>
+
           <span class="card-number">04</span>
+
         </article>
 
         <article class="concern-card">
+
           <div class="card-icon">♧</div>
+
           <h3>Long-term health concerns</h3>
+
           <p>
             Thyroid disorders, diabetes, high blood pressure
             and other ongoing concerns.
           </p>
+
           <span class="card-number">05</span>
+
         </article>
 
       </div>
@@ -333,38 +393,85 @@
         <div class="service-grid">
 
           <div class="service-item">
+
             <span>♙</span>
-            <h3>Homeopathic consultation</h3>
+
+            <h3>Online homeopathic consultation</h3>
+
             <p>
               Online consultation requests and follow-up coordination.
             </p>
+
           </div>
 
           <div class="service-item">
+
             <span>☏</span>
+
             <h3>Counselling services</h3>
+
             <p>
               A supportive space to discuss your concerns.
             </p>
+
           </div>
 
           <div class="service-item">
+
             <span>❋</span>
+
             <h3>Holistic wellness guidance</h3>
+
             <p>
               General guidance focused on overall wellbeing.
             </p>
+
           </div>
 
           <div class="service-item">
+
             <span>♧</span>
+
             <h3>Team-based healthcare</h3>
+
             <p>
               Coordinated communication with the care team.
             </p>
+
           </div>
 
         </div>
+
+      </div>
+
+    </section>
+
+    <!-- Online Consultation Information -->
+    <section class="section">
+
+      <div class="section-heading centered">
+
+        <span class="eyebrow">ONLINE CONSULTATION</span>
+
+        <h2>
+          Connect with us <em>from anywhere.</em>
+        </h2>
+
+        <p>
+          Drishti Homeopathic World currently provides online
+          consultation. Contact our team to enquire about the
+          consultation process and availability.
+        </p>
+
+      </div>
+
+      <div class="hero-actions" style="justify-content:center;">
+
+        <a class="button button-primary"
+          href="https://wa.me/919555715210"
+          target="_blank" rel="noopener">
+          Enquire on WhatsApp ↗
+        </a>
 
       </div>
 
@@ -388,15 +495,18 @@
         </p>
 
         <div class="contact-detail">
+
           <span>☎</span>
 
           <div>
             <small>Call / WhatsApp</small>
             <strong>9555715210</strong>
           </div>
+
         </div>
 
         <div class="contact-detail">
+
           <span>✉</span>
 
           <div>
@@ -404,10 +514,12 @@
 
             <strong>
               <a href="mailto:dristhihomeopathicworld@gmail.com">
-                drishtihomeopathicworld@gmail.com
+                dristhihomeopathicworld@gmail.com
               </a>
             </strong>
+
           </div>
+
         </div>
 
       </div>
@@ -443,6 +555,7 @@
         </label>
 
         <select id="patientConcern" name="concern" required>
+
           <option value="">Select a concern</option>
           <option>Mental & emotional wellbeing</option>
           <option>Skin & hair</option>
@@ -450,6 +563,7 @@
           <option>Joint / other health concerns</option>
           <option>Long-term health concerns</option>
           <option>General enquiry</option>
+
         </select>
 
         <label for="preferredTime">
@@ -477,14 +591,12 @@
         <!-- Social Media Buttons -->
         <div class="appointment-social-buttons">
 
-          <!-- WhatsApp Form Submit -->
           <button
             class="button button-primary submit-button"
             type="submit">
             Continue on WhatsApp →
           </button>
 
-          <!-- Instagram -->
           <a
             class="button button-light"
             href="https://www.instagram.com/drishtihomeopathicworld?dmpr=MXJvd2o5a3JhZjltZQ=="
@@ -493,53 +605,17 @@
             Continue on Instagram ↗
           </a>
 
-          <!-- Facebook -->
-          <a
-            class="button button-light"
-            href="https://www.facebook.com/"
-            target="_blank"
-            rel="noopener">
-            Continue on Facebook ↗
-          </a>
-
         </div>
 
         <small class="form-privacy">
           This form does not store your information. The WhatsApp
           button prepares a message for you to review and send.
-          Instagram and Facebook buttons open their respective pages.
+          Instagram opens the official social media page.
         </small>
 
         <p class="form-status" id="formStatus" role="status"></p>
 
       </form>
-
-    </section>
-
-    <!-- Location Section -->
-    <section class="location-section">
-
-      <div>
-
-        <span class="eyebrow">OUR FUTURE OFFLINE BRANCH</span>
-
-        <h2>
-          Coming soon to <em>Shikarpur.</em>
-        </h2>
-
-        <p>
-          District Maharajganj, Uttar Pradesh – 273302
-        </p>
-
-      </div>
-
-      <a
-        class="button button-light"
-        href="https://maps.app.goo.gl/h2Kd1QAsyzG4sY4QA"
-        target="_blank"
-        rel="noopener">
-        View exact clinic location on map ↗
-      </a>
 
     </section>
 
@@ -564,7 +640,7 @@
       An initiative by
       <strong>Dr. Krishna Kumar Singh, BHMS(S), Kanpur</strong>
       <br>
-      A team-based healthcare initiative
+      Online consultation and wellness guidance
     </p>
 
     <!-- Footer Social Links -->
@@ -586,13 +662,6 @@
         target="_blank"
         rel="noopener">
         Instagram
-      </a>
-
-      <a
-        href="https://www.facebook.com/"
-        target="_blank"
-        rel="noopener">
-        Facebook
       </a>
 
     </div>
@@ -622,6 +691,7 @@
     ☏
   </a>
 
+  <!-- JavaScript -->
   <script src="script.js"></script>
 
 </body>
