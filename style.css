@@ -911,3 +911,24 @@ nav a:hover,
         top: 82px;
     }
 }
+
+/* Appointment Social Media Buttons */
+
+.appointment-social-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.appointment-social-buttons .button {
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.appointment-social-buttons a {
+  text-decoration: none;
+}
+
