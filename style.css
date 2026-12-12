@@ -1878,3 +1878,33 @@ textarea:focus-visible {
         height: 68px;
     }
 }
+/* FORCE BIGGER LOGO */
+.site-header .logo img {
+    width: 120px !important;
+    height: 120px !important;
+    max-width: none !important;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Header height adjustment */
+.site-header {
+    min-height: 135px;
+}
+
+.site-header .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+@media (max-width: 760px) {
+    .site-header .logo img {
+        width: 85px !important;
+        height: 85px !important;
+    }
+
+    .site-header {
+        min-height: 95px;
+    }
+}
