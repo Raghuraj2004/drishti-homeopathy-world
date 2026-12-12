@@ -1856,3 +1856,25 @@ textarea:focus-visible {
         transform: none;
     }
 }
+/* Bigger and clearer website logo */
+.logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Header alignment */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* Mobile screen */
+@media (max-width: 760px) {
+    .logo img {
+        width: 68px;
+        height: 68px;
+    }
+}
